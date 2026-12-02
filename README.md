@@ -1,3 +1,7 @@
+Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/mustar-finite-window; archived copy with full history. Licence unchanged.
+
+Zenodo: <https://doi.org/10.5281/zenodo.24326113>
+
 # Linear versus global stability in a Coulomb-penalized Matsubara spin chain
 
 The paper asks when the normal configuration is the global minimum of a finite-window spin model. In the mirror sector, one quadratic test exactly characterizes global stability and uniqueness; in the full class, nonnegativity of two forms suffices for uniqueness. Interval arithmetic certifies sufficient ranges for 36 cutoff choices, without claiming optimal endpoints or interpolation. At $\lambda=8$, $N_c=5$, and $\mu^*=20$, a finite-support competitor has lower energy at $T=1/40$ despite a positive Hessian for all $T\ge1/40$; this is a spin-model result, not a measured transition or materials prediction.
