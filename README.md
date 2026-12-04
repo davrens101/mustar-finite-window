@@ -1,8 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24326113>
-
 # Linear versus global stability in a Coulomb-penalized Matsubara spin chain
+
+Reproduce finite certificates that separate linear from global stability in a Coulomb-penalized Matsubara spin chain.
+
+**Preprint, sole author: Davis Rens.** Lean covers the finite core only.
+
+[Certificate replay and dependencies](#reproduce-the-certificates)
+
 
 The paper asks when the normal configuration is the global minimum of a finite-window spin model. In the mirror sector, one quadratic test exactly characterizes global stability and uniqueness; in the full class, nonnegativity of two forms suffices for uniqueness. Interval arithmetic certifies sufficient ranges for 36 cutoff choices, without claiming optimal endpoints or interpolation. At $\lambda=8$, $N_c=5$, and $\mu^*=20$, a finite-support competitor has lower energy at $T=1/40$ despite a positive Hessian for all $T\ge1/40$; this is a spin-model result, not a measured transition or materials prediction.
 
@@ -90,3 +93,5 @@ The companion bounds paper is [arXiv:2611.20496](https://arxiv.org/abs/2611.2049
 ## AI use
 
 AI agents generated proofs, certificates, code, Lean sources and manuscript drafts and edits under Davis Rens's direction and review. No AI agent is an author.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
