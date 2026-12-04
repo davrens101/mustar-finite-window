@@ -1,4 +1,4 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/mustar-finite-window; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24326113>
 
@@ -19,10 +19,10 @@ The paper asks when the normal configuration is the global minimum of a finite-w
 
 ![Certified negative energy witnesses at three temperatures](figures/readable-evidence.png)
 
-Research record: [Linear versus global stability in a Coulomb-penalized Matsubara spin chain](https://supermatics.io/research/coulomb-spin-chain).
+Research record: [Linear versus global stability in a Coulomb-penalized Matsubara spin chain](https://doi.org/10.5281/zenodo.24326111).
 
-Davis Rens, SuperMatics Inc. Software supplement for
-[SuperMatics-Inc/mustar-finite-window](https://github.com/SuperMatics-Inc/mustar-finite-window), version 1.0.0.
+Davis Rens, SuperMatics (acquired 2026) Software supplement for
+[davrens101/mustar-finite-window](https://github.com/davrens101/mustar-finite-window), version 1.0.0.
 DOI: [10.5281/zenodo.24326113](https://doi.org/10.5281/zenodo.24326113).
 
 ## Results and hypotheses
